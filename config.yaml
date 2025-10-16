@@ -1,0 +1,34 @@
+# Data configuration
+data:
+  audiomnist_processed: data/processed/audiomnist_features.npy
+  musical_processed: data/processed/musical_features.npy
+  n_mfcc: 40
+  duration: 3.0
+  sample_rate: 22050
+
+# Model configuration
+model:
+  num_classes: 10
+  hidden: 64  # Reference model proven value
+  activation: square 
+# Training configuration
+training:
+  epochs: 100
+  batch_size: 32
+  learning_rate: 0.001
+  test_split: 0.2
+  val_split: 0.2  # Of training data
+  random_seed: 42
+
+# CKKS configuration (for encrypted training)
+ckks:
+  poly_modulus_degree: 8192
+  coeff_mod_bit_sizes: [60, 40, 40, 60]  # 4 levels for degree-2 activations
+  scale_bits: 40
+
+# Activation function configuration 
+activation:
+  degree: 2  
+  arelu_degree: 3 
+  asigmoid_degree: 3  
+  interval: [-5, 5]
