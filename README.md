@@ -1,6 +1,6 @@
 # Audio Classification Using Homomorphic Encryption
 
-Privacy-preserving audio classification system using Convolutional Neural Networks (CNN) with CKKS homomorphic encryption. Based on the paper "A Novel Polynomial Activation for Audio Classification Using Homomorphic Encryption" (IEEE Access 2025).
+Privacy-preserving audio classification system using Convolutional Neural Networks (CNN) with CKKS homomorphic encryption.
 
 ## Overview
 
@@ -127,5 +127,6 @@ If you use this code, please cite:
 - [IEEE Access Paper](https://ieeexplore.ieee.org/document/11006737) - Original paper
 
 ## License
+
 
 MIT License - See LICENSE file for details
